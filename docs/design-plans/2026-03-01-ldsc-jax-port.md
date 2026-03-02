@@ -1,5 +1,7 @@
 # LDSC JAX Port Design
 
+**Status:** Approved for Implementation
+
 ## Summary
 
 This project ports the LDSC (Linkage Disequilibrium Score Regression) statistical genetics toolkit from its original NumPy implementation to JAX, creating a new `ldsc-jax` Python package. LDSC is a method for estimating heritability and genetic correlation from GWAS summary statistics using LD score regression. The port targets the core functionality: summary statistics munging, LD score computation from Plink genotype files, heritability estimation, and genetic correlation estimation between traits.
